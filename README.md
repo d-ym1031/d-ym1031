@@ -1,15 +1,9 @@
-## だーやま（d-ym1031）
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" width="100%" alt="DĀYAMA（だーやま） · @d-ym1031 · 機械工学を学ぶ大学生"></picture>
 
-機械工学科B3  
-**Android / Flutter のアプリ開発
-Raspberry Piスクリプト
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/motion-dark.svg"><img src="assets/motion-light.svg" width="100%" alt="スライダクランク機構と、クランク角に応じたスライダーの位置 x(θ)"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/devices-dark.svg"><img src="assets/devices-light.svg" width="100%" alt="Android アプリを Flutter で開発し、Raspberry Pi 用のスクリプトを書いています。"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub · 2026-01 to 2026-12 · 8 contributions · 2026-02 (7), 2026-06 (1)"></picture>
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=d-ym1031&theme=2077)
-
-<!--
-<img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d-ym1031&layout=compact&count_private=true&show_icons=true&theme=tokyonight" />
-<img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=d-ym1031&count_private=true&show_icons=true&theme=tokyonight" />
--->
+<a href="https://github.com/d-ym1031?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="@d-ym1031 のリポジトリを見る"></picture></a>
